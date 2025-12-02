@@ -1,0 +1,28 @@
+/* ==========================
+   Contenedor de la barra de búsqueda
+   ========================== */
+.search-bar-container {
+    display: flex; /* Usamos flexbox para organizar los elementos horizontalmente */
+    justify-content: center; /* Centrar los elementos horizontalmente */
+    gap: 10px; /* Espacio entre input y select */
+    margin-bottom: 20px; /* Separación inferior con otros elementos */
+}
+
+/* ==========================
+   Input de búsqueda
+   ========================== */
+.search-input {
+    padding: 8px; /* Espacio interno */
+    width: 250px; /* Ancho fijo del input */
+    border: 1px solid #ccc; /* Borde gris claro */
+    border-radius: 5px; /* Bordes ligeramente redondeados */
+}
+
+/* ==========================
+   Selector de límite de resultados
+   ========================== */
+.limit-select {
+    padding: 8px; /* Espacio interno */
+    border: 1px solid #ccc; /* Borde gris claro */
+    border-radius: 5px; /* Bordes ligeramente redondeados */
+}

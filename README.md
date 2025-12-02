@@ -1,70 +1,59 @@
-# Getting Started with Create React App
+> # Importante:
+> ## **Ejercicio hecho con IA y  ChatGPT**
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# Requerimientos de la Aplicación
 
-## Available Scripts
+Debes desarrollar una aplicación utilizando la **API de Rick and Morty**.  
+Recuerda **realizar commits cada 20 minutos** y emplear los **Hooks de React** vistos en clase.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 1. Buscador de episodios (1 punto)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+La aplicación debe incluir un buscador que permita encontrar episodios filtrando por **nombre** (`filter by name`).  
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Los resultados deben mostrar únicamente los episodios cuyo título coincida con el texto introducido por el usuario.  
+- Ejemplo:  
+  [https://rickandmortyapi.com/api/episode/?name=textodebusqueda](https://rickandmortyapi.com/api/episode/?name=textodebusqueda)
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 2. Listado de personajes de un episodio (2,5 puntos)
 
-### `npm run build`
+- Una vez mostrados los episodios, el usuario podrá hacer clic en uno de ellos.  
+- Al seleccionar un episodio, la aplicación deberá mostrar un listado de los **personajes** que aparecen en dicho episodio.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 3. Navegación entre personajes y episodios (2,5 puntos)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- Después de mostrar el listado de personajes, el usuario podrá clicar sobre cualquiera de ellos.  
+- Al seleccionar un personaje:  
+  - Se deberá cargar, dentro del mismo componente anterior, un listado de otros **episodios** en los que dicho personaje ha aparecido.  
+  - El usuario podrá volver a seleccionar un episodio de esa lista para ver sus personajes, repitiendo el ciclo de forma indefinida.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 4. Filtro de número de resultados (1 punto)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- El buscador debe incluir un **desplegable** que permita limitar la cantidad de resultados mostrados.  
+- Valores permitidos: `3`, `5` y `10`.  
+- Este filtro debe aplicarse a ambos listados (**episodios** y **personajes**).
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 5. Información mínima y ventana flotante (1 + 2 puntos)
 
-## Learn More
+Cada elemento mostrado en los listados debe incluir, como mínimo:  
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- **Nombre**  
+- **Imagen**  
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Además, al pasar el ratón por encima (`onMouseOver`):  
 
-### Code Splitting
+- Debe aparecer una **ventana flotante** con información más detallada (1 punto).  
+- Esta ventana debe seguir la **posición del ratón**, hasta que se pase por encima de otro elemento (2 puntos).  
+- El comportamiento debe replicar el estilo del ejemplo:  
+  [https://codepen.io/OscarGarcia/pen/wGYwRy](https://codepen.io/OscarGarcia/pen/wGYwRy)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)

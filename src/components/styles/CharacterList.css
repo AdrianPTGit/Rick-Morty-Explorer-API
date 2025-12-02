@@ -1,0 +1,58 @@
+/* ==========================
+   Lista de personajes
+   ========================== */
+.character-list {
+    display: grid;
+    /* Usamos grid para organizar las tarjetas */
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    /* Columnas adaptables según espacio disponible */
+    gap: 15px;
+    /* Espacio entre tarjetas */
+}
+
+/* ==========================
+   Tarjeta de cada personaje
+   ========================== */
+.character-card {
+    padding: 10px;
+    /* Espacio interno */
+    background: #fff;
+    /* Fondo blanco */
+    border-radius: 10px;
+    /* Bordes redondeados */
+    border: 1px solid #ccc;
+    /* Borde gris claro */
+    text-align: center;
+    /* Centrar contenido */
+    cursor: pointer;
+    /* Cursor de puntero al pasar por encima */
+    transition: transform 0.2s;
+    /* Animación suave al escalar */
+}
+
+/* Escala la tarjeta ligeramente al hacer hover */
+.character-card:hover {
+    transform: scale(1.02);
+}
+
+/* ==========================
+    Imagen del personaje
+   ========================== */
+.character-img {
+    width: 100%;
+    /* Imagen ocupa todo el ancho de la tarjeta */
+    border-radius: 10px;
+    /* Bordes redondeados */
+    margin-bottom: 10px;
+    /* Separación inferior */
+}
+
+/* ==========================
+    Nombre del personaje
+   ========================== */
+.character-name {
+    font-weight: bold;
+    /* Texto en negrita */
+    font-size: 1rem;
+    /* Tamaño de fuente estándar */
+}

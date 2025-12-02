@@ -1,0 +1,43 @@
+/* ==========================
+   Lista de episodios
+   ========================== */
+.episode-list {
+    display: grid; /* Usamos grid para organizar las tarjetas de episodios */
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Columnas adaptables según el espacio disponible */
+    gap: 15px; /* Espacio entre tarjetas */
+}
+
+/* ==========================
+   Tarjeta de cada episodio
+   ========================== */
+.episode-card {
+    background: #fafafa; /* Fondo gris claro */
+    padding: 15px; /* Espacio interno */
+    border-radius: 10px; /* Bordes redondeados */
+    border: 1px solid #ddd; /* Borde gris claro */
+    cursor: pointer; /* Cursor de puntero al pasar por encima */
+    transition: transform 0.2s, box-shadow 0.2s; /* Animación suave al escalar y al aplicar sombra */
+}
+
+/* Efecto hover: escalado y sombra */
+.episode-card:hover {
+    transform: scale(1.03); /* Escala ligeramente la tarjeta */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); /* Sombra suave para resaltar */
+}
+
+/* ==========================
+   Título del episodio
+   ========================== */
+.episode-title {
+    font-size: 1.1rem; /* Tamaño de fuente ligeramente mayor */
+    font-weight: bold; /* Texto en negrita */
+    margin-bottom: 5px; /* Separación inferior */
+}
+
+/* ==========================
+   Código del episodio (ej: S01E01)
+   ========================== */
+.episode-code {
+    color: #555; /* Color gris medio */
+    font-size: 0.9rem; /* Fuente más pequeña que el título */
+}

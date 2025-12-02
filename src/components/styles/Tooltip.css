@@ -1,0 +1,32 @@
+/* ==========================
+   Contenedor del tooltip
+   ========================== */
+.tooltip {
+    position: fixed; /* Posición fija en la ventana, sigue al ratón */
+    background: rgba(0, 0, 0, 0.85); /* Fondo negro semi-transparente */
+    color: white; /* Texto blanco */
+    padding: 10px; /* Espacio interno */
+    border-radius: 8px; /* Bordes redondeados */
+    pointer-events: none; /* No bloquea clics del ratón en otros elementos */
+    z-index: 9999; /* Se muestra por encima de otros elementos */
+    width: 220px; /* Ancho fijo del tooltip */
+    font-size: 0.9rem; /* Tamaño de fuente ligeramente pequeño */
+    transform: translate(10px, 10px); /* Desplazamiento inicial respecto al ratón */
+}
+
+/* ==========================
+   Título dentro del tooltip
+   ========================== */
+.tooltip-title {
+    font-weight: bold; /* Texto en negrita */
+    margin-bottom: 5px; /* Separación inferior */
+}
+
+/* ==========================
+   Imagen dentro del tooltip
+   ========================== */
+.tooltip-img {
+    width: 100%; /* Imagen ocupa todo el ancho del tooltip */
+    border-radius: 8px; /* Bordes redondeados */
+    margin-bottom: 5px; /* Separación inferior */
+}
